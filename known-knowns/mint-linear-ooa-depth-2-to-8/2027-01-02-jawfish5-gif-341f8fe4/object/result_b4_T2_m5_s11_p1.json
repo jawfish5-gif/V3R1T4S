@@ -1,0 +1,91 @@
+{
+  "target_id": "mint-linear-ooa-depth-2-to-8",
+  "partial_win": "p1",
+  "claim": "No linear OOA(4^5, 11, F_4, 2, 4) exists.",
+  "field": "F_4 = F_2[x]/(x^2+x+1); elements 0, 1, 2=w, 3=w^2=w+1; addition XOR",
+  "cell": {
+    "b": 4,
+    "T": 2,
+    "m": 5,
+    "s": 11
+  },
+  "k_excluded": 4,
+  "dual_statement": "No linear [(11, 2), 17, 5]-NRT code over F_4 exists (Euclidean dual).",
+  "mint_before": {
+    "constructive_linear_t": 2,
+    "linear_lower_bound_t": 1
+  },
+  "mint_after": {
+    "linear_lower_bound_t": 2,
+    "exact_t": 2,
+    "exact_strength_k": 3
+  },
+  "depth_reduction_cells": [
+    {
+      "b": 4,
+      "T": 3,
+      "m": 5,
+      "s": 11,
+      "linear_lower_bound_t_before": 1,
+      "linear_lower_bound_t_after": 2,
+      "exact_t": 2,
+      "exact_strength_k": 3
+    }
+  ],
+  "proof": "exhaustive computer search; three independent programs agree",
+  "provers": [
+    {
+      "name": "prover 1",
+      "file": "how-we-built-it/exact_ooa_gf4.cpp",
+      "formulation": "primal C++ enumeration of first columns with a DP cost table and S_5 x Gal(F_4/F_2) orbit reduction",
+      "sha256": "2fdba2419781c10c4595933f9600bd885315d44d72e8ffdf7d01d19a1d853caa"
+    },
+    {
+      "name": "prover 2",
+      "file": "how-we-built-it/independent_dual_prover_gf4.py",
+      "formulation": "pure Python enumeration of systematic dual codes; no S_5 orbit reduction and no Frobenius",
+      "sha256": "529898b933cfd61fa1fe1d10d0a863ca9c0b4ccf994d07cb48818c7376d63cc9"
+    },
+    {
+      "name": "prover 3",
+      "file": "verify-it-yourself/skeptic_cpsat_prover_gf4.py",
+      "formulation": "OR-Tools CP-SAT model of subspaces of PG(4,4); no S_5 orbit reduction and no Frobenius",
+      "sha256": "7340750904e5202a28c37fda8c0561e850a2d57ac24f48253f576343afdada8d"
+    }
+  ],
+  "results": {
+    "s10_control_feasible": {
+      "prover1": "FOUND",
+      "prover2": "FOUND",
+      "prover3": "FOUND"
+    },
+    "s11_target": {
+      "prover1": "INFEASIBLE",
+      "prover2": "INFEASIBLE",
+      "prover3": "INFEASIBLE"
+    },
+    "s12_control_infeasible": {
+      "prover1": "INFEASIBLE",
+      "prover2": "INFEASIBLE",
+      "prover3": "INFEASIBLE"
+    }
+  },
+  "witnesses_s10": [
+    {
+      "file": "verify-it-yourself/witnesses/witness_s10.txt",
+      "sha256": "ef4c8bc74b8cbfa2e5992e0acdb2c419e3f444c4369521943d81919c62a749ee"
+    },
+    {
+      "file": "verify-it-yourself/witnesses/witness_s10_py.txt",
+      "sha256": "ef4c8bc74b8cbfa2e5992e0acdb2c419e3f444c4369521943d81919c62a749ee"
+    },
+    {
+      "file": "verify-it-yourself/witnesses/witness_s10_cpsat.txt",
+      "sha256": "22b944b38765e1f6e2ab4ac5f5cc2dca6caced7f3e869a83cba3ba8e541ee125"
+    }
+  ],
+  "checker": {
+    "file": "verify-it-yourself/verify_ooa.py",
+    "sha256": "f2631f80572fde6a8b2053601684b11a2bc84c566373c0b079b7a6af4fc4373a"
+  }
+}
