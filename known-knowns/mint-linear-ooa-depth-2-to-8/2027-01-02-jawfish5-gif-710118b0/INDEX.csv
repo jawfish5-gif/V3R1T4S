@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+mint-linear-ooa-depth-2-to-8,"b=3, T=2, m=6, s=8 (linear OOA over F_3); by depth reduction also T=3 and T=4","no linear OOA of strength k=5; linear lower bound t=2; exact t=2","constructive linear t=2; linear lower bound on t is 1",2027-01-02T15:50:48Z,object/result_b3_T2_m6_s8_p1.json,710118b09dc38f7f6f38ee5bfc902f856f5596a880d6fd62d25d9086911c0c40

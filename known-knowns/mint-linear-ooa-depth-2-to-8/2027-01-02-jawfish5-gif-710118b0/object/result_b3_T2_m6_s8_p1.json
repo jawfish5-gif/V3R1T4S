@@ -1,0 +1,95 @@
+{
+  "target_id": "mint-linear-ooa-depth-2-to-8",
+  "partial_win": "p1",
+  "claim": "No linear OOA(3^6, 8, F_3, 2, 5) exists.",
+  "field": "F_3, prime field, integers mod 3",
+  "cell": {
+    "b": 3,
+    "T": 2,
+    "m": 6,
+    "s": 8
+  },
+  "k_excluded": 5,
+  "dual_statement": "No linear [(8, 2), 10, 6]-NRT code over F_3 exists (Euclidean dual).",
+  "mint_before": {
+    "constructive_linear_t": 2,
+    "linear_lower_bound_t": 1
+  },
+  "mint_after": {
+    "linear_lower_bound_t": 2,
+    "exact_t": 2,
+    "exact_strength_k": 4
+  },
+  "depth_reduction_cells": [
+    {
+      "b": 3,
+      "T": 3,
+      "m": 6,
+      "s": 8,
+      "linear_lower_bound_t_before": 1,
+      "linear_lower_bound_t_after": 2,
+      "exact_t": 2
+    },
+    {
+      "b": 3,
+      "T": 4,
+      "m": 6,
+      "s": 8,
+      "linear_lower_bound_t_before": 1,
+      "linear_lower_bound_t_after": 2,
+      "exact_t": 2
+    }
+  ],
+  "proof": "exhaustive computer search with symmetry reduction; three independent programs agree",
+  "provers": [
+    {
+      "name": "prover 1",
+      "file": "how-we-built-it/prover1_primal_cpp_orbit_reduced.cpp",
+      "formulation": "primal flags, C++17, Case A/B split, 11 B3 orbits, H_r reduction on B4, orbit-index ordering",
+      "sha256": "759ee29cfdf090a8b6d0b76d9c511ae95eba2127e520624b56b4a2599195c7fa"
+    },
+    {
+      "name": "prover 2",
+      "file": "how-we-built-it/prover2_primal_python.py",
+      "formulation": "primal flags, pure Python, Case A/B split, 11 B3 orbits, no H_r reduction, no orbit-index ordering",
+      "sha256": "ea5fd7f5ddb8f9c230a2dbbd8c9ed0ffe2035d1849b03f72f009f483102d3351"
+    },
+    {
+      "name": "prover 3",
+      "file": "verify-it-yourself/prover3_dual_nrt_cpp.cpp",
+      "formulation": "dual NRT code, systematic generator H = [Q | I], direct dual minimum RT distance check, Case A/B split, 11 orbits",
+      "sha256": "e785006f70c5041dfd9e0774413fb986d123ff3eb83984bf6a646b69d51f92af"
+    }
+  ],
+  "results": {
+    "s7_control_feasible": {
+      "prover1": "FOUND",
+      "prover2": "FOUND",
+      "prover3": "FOUND"
+    },
+    "s8_target": {
+      "prover1": "INFEASIBLE",
+      "prover2": "INFEASIBLE",
+      "prover3": "INFEASIBLE"
+    },
+    "s9_control_infeasible": {
+      "prover1": "INFEASIBLE",
+      "prover2": "INFEASIBLE",
+      "prover3": "INFEASIBLE"
+    }
+  },
+  "witnesses_s7": [
+    {
+      "file": "verify-it-yourself/witnesses/witness_s7_prover1.txt",
+      "sha256": "042d3c921f80c0d815b5bca51b48a274f54afe8670a5382c7b817bd189ed19c4"
+    },
+    {
+      "file": "verify-it-yourself/witnesses/witness_s7_prover3.txt",
+      "sha256": "55088334a0e69deba24d1eb3bc864a68d9d4e1537991cc19b06731a6a80c07d9"
+    }
+  ],
+  "checker": {
+    "file": "verify-it-yourself/verify_ooa.py",
+    "sha256": "f2631f80572fde6a8b2053601684b11a2bc84c566373c0b079b7a6af4fc4373a"
+  }
+}
