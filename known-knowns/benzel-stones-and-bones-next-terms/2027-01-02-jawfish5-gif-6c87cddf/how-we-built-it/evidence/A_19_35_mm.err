@@ -1,0 +1,17 @@
+  [A] row 0/35 (w=1): raw=3 kept=3 dt_exp=0.00s dt_prn=0.00s
+  [A] row 1/35 (w=3): raw=10 kept=10 dt_exp=0.00s dt_prn=0.00s
+  [A] row 2/35 (w=5): raw=25 kept=24 dt_exp=0.00s dt_prn=0.00s
+  [A] row 3/35 (w=6): raw=92 kept=70 dt_exp=0.00s dt_prn=0.00s
+  [A] row 4/35 (w=8): raw=202 kept=168 dt_exp=0.00s dt_prn=0.00s
+  [A] row 5/35 (w=9): raw=759 kept=469 dt_exp=0.00s dt_prn=0.00s
+  [A] row 6/35 (w=11): raw=1634 kept=1199 dt_exp=0.00s dt_prn=0.00s
+  [A] row 7/35 (w=12): raw=6263 kept=3255 dt_exp=0.00s dt_prn=0.01s
+  [A] row 8/35 (w=14): raw=13403 kept=8596 dt_exp=0.01s dt_prn=0.03s
+  [A] row 9/35 (w=15): raw=52752 kept=23187 dt_exp=0.02s dt_prn=0.07s
+  [A] row 10/35 (w=17): raw=112502 kept=62800 dt_exp=0.07s dt_prn=0.20s
+  [A] row 11/35 (w=18): raw=452244 kept=169140 dt_exp=0.27s dt_prn=0.65s
+  [A] row 12/35 (w=20): raw=963067 kept=468155 dt_exp=1.28s dt_prn=2.02s
+  [A] row 13/35 (w=21): raw=3948640 kept=1261639 dt_exp=6.08s dt_prn=6.39s
+  [A] row 14/35 (w=23): raw=8405980 kept=3559967 dt_exp=24.14s dt_prn=17.58s
+  [A] row 15/35 (w=24): raw=35120889 kept=6243619 dt_exp=97.49s dt_prn=45.24s
+  [A] row 16/35 (w=26): raw=62235825 kept=10478308 dt_exp=300.52s dt_prn=80.45s

@@ -1,0 +1,22 @@
+PROG_A a=12 b=20 h=3 nlim=200 peak=3907@r=9 sec=0.062 ovf=0 ans1=- ans3=636692155
+PROG_B a=12 b=20 h=3 nlim=200 N=192 peak=3907@r=9 sec=0.066 ovf=0 mod=1000000007 ans1=636692155 ans3=-
+PROG_A a=12 b=20 h=3 nlim=200 peak=3907@r=9 sec=0.056 ovf=0 ans1=- ans3=637364491
+PROG_B a=12 b=20 h=3 nlim=200 N=192 peak=3907@r=9 sec=0.065 ovf=0 mod=998244353 ans1=637364491 ans3=-
+PROG_A a=12 b=21 h=3 nlim=200 peak=12194@r=10 sec=0.125 ovf=0 ans1=- ans3=779334671
+PROG_B a=12 b=21 h=3 nlim=200 N=195 peak=12194@r=10 sec=0.140 ovf=0 mod=1000000007 ans1=779334671 ans3=-
+PROG_A a=12 b=21 h=3 nlim=200 peak=12194@r=10 sec=0.125 ovf=0 ans1=- ans3=925488433
+PROG_B a=12 b=21 h=3 nlim=200 N=195 peak=12194@r=10 sec=0.145 ovf=0 mod=998244353 ans1=925488433 ans3=-
+PROG_A a=17 b=30 h=3 nlim=200 peak=456880@r=14 sec=17.618 ovf=0 ans1=- ans3=337426912
+PROG_B a=17 b=30 h=3 nlim=200 N=402 peak=458754@r=14 sec=22.157 ovf=0 mod=1000000007 ans1=337426912 ans3=-
+PROG_A a=17 b=30 h=3 nlim=200 peak=456880@r=14 sec=18.041 ovf=0 ans1=- ans3=848533612
+PROG_B a=17 b=30 h=3 nlim=200 N=402 peak=458754@r=14 sec=23.189 ovf=0 mod=998244353 ans1=848533612 ans3=-
+PROG_A a=17 b=31 h=3 nlim=200 peak=1461197@r=15 sec=49.495 ovf=0 ans1=- ans3=481379327
+PROG_B a=17 b=31 h=3 nlim=200 N=405 peak=1462523@r=15 sec=55.526 ovf=0 mod=1000000007 ans1=481379327 ans3=-
+PROG_A a=17 b=31 h=3 nlim=200 peak=1461197@r=15 sec=48.100 ovf=0 ans1=- ans3=50702469
+PROG_B a=17 b=31 h=3 nlim=200 N=405 peak=1462523@r=15 sec=52.195 ovf=0 mod=998244353 ans1=50702469 ans3=-
+PROG_A a=18 b=32 h=3 nlim=200 peak=922709@r=15 sec=58.592 ovf=0 ans1=- ans3=678667561
+PROG_B a=18 b=32 h=3 nlim=200 N=453 peak=931796@r=15 sec=71.901 ovf=0 mod=1000000007 ans1=678667561 ans3=-
+PROG_A a=18 b=32 h=3 nlim=200 peak=922709@r=15 sec=57.961 ovf=0 ans1=- ans3=896478412
+PROG_B a=18 b=32 h=3 nlim=200 N=453 peak=931796@r=15 sec=74.563 ovf=0 mod=998244353 ans1=896478412 ans3=-
+Terminated
+Terminated
